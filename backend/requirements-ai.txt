@@ -1,0 +1,3 @@
+# Optional local AI image classifier dependencies (not required for core API deployment)
+ultralytics>=8.3.0
+pillow>=10.0.0
